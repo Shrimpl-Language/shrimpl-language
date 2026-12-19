@@ -2,7 +2,7 @@
 name = "shrimpl"
 version = "0.5.5"
 edition = "2021"
-license = "MIT"
+license-file = "LICENSE"
 description = "Shrimpl programming language and LSP"
 repository = "https://github.com/Shrimpl-Language/shrimpl-language"
 readme = "README.md"
