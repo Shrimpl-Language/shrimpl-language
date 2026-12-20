@@ -1,5 +1,7 @@
 # Shrimpl 1.0 Programming Language
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 [![Shrimpl banner](assets/shrimpl_banner.png)](https://shrimpl.dev)
 
 <p align="center">
@@ -1777,3 +1779,7 @@ Shrimpl 1.0 combines the simplicity of a teaching language with practical featur
 * A smoother editor experience thanks to a bundled language server in the VS Code extension
 
 Learners can start with a few lines of code, see immediate results in the browser, and progressively discover more advanced ideas like authentication, validation, persistence, and editor tooling without leaving the language.
+
+## License
+
+Licensed under the **MIT + NO CLAUDE License (`MITNC-1.0`, `SPDX-License-Identifier: LicenseRef-MITNC-1.0`)**. See [LICENSE](LICENSE).
